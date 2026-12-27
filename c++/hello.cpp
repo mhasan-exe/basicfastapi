@@ -1,17 +1,12 @@
 #include <iostream>
 using namespace std;
-int main(){
-    int time;
-    cout << "Enter time in seconds: ";
-    cin >> time;
-    cout << "days: " << time / 86400 << endl;
-    cout << "hours: " << (time % 86400) / 3600 << endl;
-    cout << "minutes: " << (time % 3600) / 60 << endl;
-    cout << "seconds: " << time % 60 << endl;
 
-    cout << "total hours: " << time / 3600 << endl;
-    cout << "total minutes: " << time / 60 << endl;
-    cout << "Remaining seconds: " << time % 60 << endl;
-    
-    return 0;
+int main() {
+    int x , y , z, i, n, count = 0;
+    cin >> n;
+    for (i = 0; i < n; i++) {
+        cin >> x >> y >> z;
+        if (x+y+z >= 2){count++;}
+    }
+    cout << count << endl;
 }
